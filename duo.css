@@ -1,0 +1,55 @@
+/* Keep measurements independent of the surface, including while folded open. */
+.duo-surface {position:absolute; inset:0 auto 0 0; width:0; pointer-events:none}
+.duo-surface > div {
+  position:fixed; top:0; left:0; visibility:hidden; overflow:hidden;
+  width:100vw; height:100svh;
+}
+.duo-surface > div > div {height:100lvh}
+
+html[data-duo] {
+  overflow-x:clip;
+  overscroll-behavior-x:none;
+  --duo-extra:calc(var(--duo-width) - var(--duo-page));
+  --duo-left:0px;
+  --duo-right:var(--duo-extra);
+}
+html[data-duo] body {
+  position:relative; isolation:isolate;
+  width:min(100%, var(--duo-page));
+}
+/* Only the decorative layer spans the entire Safari surface. */
+html[data-duo] .duo-surface {
+  width:var(--duo-width); background:inherit; z-index:-1; pointer-events:auto;
+}
+html[data-duo]:not([data-duo-magnified]),
+html[data-duo]:not([data-duo-magnified]) :is(body, .duo-surface) {
+  touch-action:pan-y pinch-zoom;
+}
+
+/* Mirror the scroll origin while leaving the page's reading order alone. */
+html[data-duo="left"] {
+  direction:rtl;
+  --duo-left:var(--duo-extra);
+  --duo-right:0px;
+}
+html[data-duo="left"] body {direction:ltr; margin-left:auto}
+html[data-duo="left"] .duo-surface {left:auto; right:0}
+
+/* Grow the paint box while keeping the content in its original position. */
+html[data-duo] [data-duo-background] {
+  margin-left:calc(-1 * var(--duo-left));
+  margin-right:calc(-1 * var(--duo-right));
+}
+html[data-duo] [data-duo-background=""] {
+  border-left:var(--duo-left) solid transparent;
+  border-right:var(--duo-right) solid transparent;
+  background-origin:border-box;
+  background-clip:border-box;
+}
+
+/* Padding lets decorative children spill past the page, even with overflow:clip. */
+html[data-duo] [data-duo-background="artwork"] {
+  padding-left:calc(var(--duo-left) + var(--duo-gutter, 0px));
+  padding-right:calc(var(--duo-right) + var(--duo-gutter, 0px));
+}
+html[data-duo] [data-duo-inset] {left:var(--duo-left); right:var(--duo-right)}

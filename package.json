@@ -1,0 +1,14 @@
+{
+  "name": "@aether/duo-background",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Extend backgrounds behind Safari’s side controls on the iPhone Duo cover display.",
+  "exports": {
+    "./duo.js": "./duo.js",
+    "./duo.css": "./duo.css"
+  },
+  "files": ["duo.js", "duo.css", "duo.test.mjs", "docs", "index.html", "demo"],
+  "scripts": {
+    "test": "node --test duo.test.mjs"
+  }
+}

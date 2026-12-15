@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>Viewport · DuoBackground</title>
+  <link rel="stylesheet" href="./demo/viewport.css">
+  <link rel="stylesheet" href="./duo.css">
+  <script defer src="./duo.js"></script>
+  <script defer src="./demo/viewport.js"></script>
+</head>
+<body>
+  <main>
+    <div class="column title">
+      <h1>Viewport</h1>
+      <button id="copy"><span role="status">Copy report</span></button>
+    </div>
+    <figure data-duo-background="artwork" aria-label="Visible width within the page background">
+      <div id="visible"><span id="width"></span></div>
+    </figure>
+    <div class="column readings">
+      <noscript>Enable JavaScript to read this browser’s viewport.</noscript>
+      <dl id="sizes"></dl>
+      <section>
+        <h2>Background</h2>
+        <p id="summary"></p>
+        <dl id="background"></dl>
+      </section>
+      <section>
+        <h2>Position</h2>
+        <dl id="position"></dl>
+      </section>
+      <section>
+        <h2>Display</h2>
+        <dl id="display"></dl>
+      </section>
+    </div>
+  </main>
+  <dialog>
+    <h2>Copy report manually</h2>
+    <textarea readonly aria-label="Viewport report"></textarea>
+    <button id="close">Close</button>
+  </dialog>
+</body>
+</html>
