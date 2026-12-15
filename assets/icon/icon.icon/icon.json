@@ -1,0 +1,313 @@
+{
+  "features": [
+    "refractivity",
+    "specular-location"
+  ],
+  "fill": "system-light",
+  "groups": [
+    {
+      "name": "Controls",
+      "layers": [
+        {
+          "name": "Controls",
+          "image-name": "controls.svg",
+          "glass": false,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "extended-srgb:0.07000,0.07000,0.07000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.98000,0.98000,0.98000,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-srgb:0.98000,0.98000,0.98000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "lighting": "individual",
+      "blur-material": 0.18,
+      "refractivity": {
+        "depth": 0.1,
+        "enabled": false,
+        "strength": 0.11
+      },
+      "shadow": {
+        "kind": "none",
+        "opacity": 0
+      },
+      "specular": false,
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "Glass",
+      "layers": [
+        {
+          "name": "Glass",
+          "image-name": "glass.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "extended-srgb:1.00000,1.00000,1.00000,0.93000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.05000,0.05000,0.05000,0.93000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-srgb:0.05000,0.05000,0.05000,0.93000"
+              }
+            }
+          ]
+        }
+      ],
+      "lighting": "individual",
+      "blur-material": 0.1,
+      "refractivity": {
+        "depth": 0.22,
+        "enabled": true,
+        "strength": 0.24
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 1
+      },
+      "specular": "inside",
+      "translucency": {
+        "enabled": true,
+        "value": 0.52
+      }
+    },
+    {
+      "name": "Sun",
+      "layers": [
+        {
+          "name": "Sun",
+          "image-name": "sun.svg",
+          "glass": false,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "extended-srgb:1.00000,1.00000,1.00000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.06000,0.06000,0.06000,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-srgb:0.06000,0.06000,0.06000,1.00000"
+              }
+            }
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              -27,
+              0
+            ]
+          }
+        }
+      ],
+      "lighting": "individual",
+      "blur-material": 0.18,
+      "refractivity": {
+        "depth": 0.1,
+        "enabled": false,
+        "strength": 0.11
+      },
+      "shadow": {
+        "kind": "none",
+        "opacity": 0
+      },
+      "specular": false,
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "Near ridge",
+      "layers": [
+        {
+          "name": "Near ridge",
+          "image-name": "near.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "extended-srgb:0.77500,0.77500,0.77500,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.24000,0.24000,0.24000,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-srgb:0.24000,0.24000,0.24000,1.00000"
+              }
+            }
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              -27,
+              0
+            ]
+          }
+        }
+      ],
+      "lighting": "individual",
+      "blur-material": 0.18,
+      "refractivity": {
+        "depth": 0.05,
+        "enabled": true,
+        "strength": 0.05
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.24
+      },
+      "specular": "inside",
+      "translucency": {
+        "enabled": true,
+        "value": 0.12
+      }
+    },
+    {
+      "name": "Far ridge",
+      "layers": [
+        {
+          "name": "Far ridge",
+          "image-name": "far.svg",
+          "glass": false,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "extended-srgb:0.46000,0.46000,0.46000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.54000,0.54000,0.54000,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-srgb:0.54000,0.54000,0.54000,1.00000"
+              }
+            }
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              -27,
+              0
+            ]
+          }
+        }
+      ],
+      "lighting": "individual",
+      "blur-material": 0.18,
+      "refractivity": {
+        "depth": 0.1,
+        "enabled": false,
+        "strength": 0.11
+      },
+      "shadow": {
+        "kind": "none",
+        "opacity": 0
+      },
+      "specular": false,
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "Sky",
+      "layers": [
+        {
+          "name": "Sky",
+          "image-name": "sky.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "extended-srgb:0.07500,0.07500,0.07500,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "extended-srgb:0.95000,0.95000,0.95000,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-srgb:0.95000,0.95000,0.95000,1.00000"
+              }
+            }
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              -27,
+              0
+            ]
+          }
+        }
+      ],
+      "lighting": "individual",
+      "blur-material": 0.18,
+      "refractivity": {
+        "depth": 0.1,
+        "enabled": true,
+        "strength": 0.11
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 1
+      },
+      "specular": "inside",
+      "translucency": {
+        "enabled": true,
+        "value": 0.18
+      }
+    }
+  ],
+  "supported-platforms": {
+    "circles": [
+      "watchOS"
+    ],
+    "squares": "shared"
+  }
+}

@@ -1,8 +1,16 @@
-# DuoBackground
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon/icon-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/icon/icon.png">
+    <img src="assets/icon/icon.png" alt="DuoBackground icon" width="108" height="108">
+  </picture>
+</p>
 
-Extend a section’s background behind Safari’s side controls on the iPhone Duo cover display. Keep text, navigation and buttons inside the visible page.
+<h1 align="center">DuoBackground</h1>
 
-<p>
+<p align="center">Extend a section’s background behind Safari’s side controls on the iPhone Duo cover display. Keep text, navigation and buttons inside the visible page.</p>
+
+<p align="center">
   <a href="docs/cover.png"><img src="docs/cover.png" width="292" alt="Deco’s checkerboard and rainbow extend behind Safari’s controls."></a>
   <a href="docs/kyo.png"><img src="docs/kyo.png" width="292" alt="Kyo’s graph paper fills the screen while the TestFlight button stays centred on the page."></a>
 </p>

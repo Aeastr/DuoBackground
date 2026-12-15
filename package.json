@@ -7,7 +7,7 @@
     "./duo.js": "./duo.js",
     "./duo.css": "./duo.css"
   },
-  "files": ["duo.js", "duo.css", "duo.test.mjs", "docs", "index.html", "demo"],
+  "files": ["duo.js", "duo.css", "duo.test.mjs", "docs", "index.html", "demo", "assets/icon/*.png"],
   "scripts": {
     "test": "node --test duo.test.mjs"
   }
