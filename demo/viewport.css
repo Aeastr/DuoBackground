@@ -102,3 +102,19 @@ button:hover { color: var(--text); }
 dialog { width: min(440px,90%); background: var(--paper); color: var(--text); border: none; border-radius: 22px; padding: 24px; }
 dialog::backdrop { background: #0005; }
 textarea { width: 100%; height: 40vh; margin-bottom: 16px; font-size: 16px; }
+
+.examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 14px;
+  margin-top: 18px;
+}
+.examples a { color: inherit; font-size: .9375rem; font-weight: 600; text-underline-offset: 3px; }
+.examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 6px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+}
