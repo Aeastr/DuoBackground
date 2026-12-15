@@ -49,6 +49,6 @@ Run `npm test` in the package folder with Node.js 22 or later. The tests simulat
 | 100% | 382 px | 466 px |
 | 85% | 449 px | 548 px |
 
-Rotate both ways, pinch and pan, then unfold. The page should stay aligned at rest and allow panning when magnified. If Safari persistently shrinks the document to fit the extra width, the extension switches off until the layout changes or the page reloads.
+Pinch to zoom and pan to each side. Both ends of the ruler should stay visible, and its width should match the visual viewport in CSS pixels. The copied report includes the raw visual scale for debugging. Rotate both ways, then unfold. The page should stay aligned at rest and allow panning when magnified. If Safari persistently shrinks the document to fit the extra width, the extension switches off until the layout changes or the page reloads.
 
 The measurements and zoom behaviour are adapted from dylanmcd.com’s Safari cover example and [SkyWT’s rounded-drawer](https://github.com/Skywt2003/rounded-drawer). The MIT notice is included in [duo.js](../duo.js).

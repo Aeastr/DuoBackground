@@ -23,9 +23,11 @@ function display(id, readings) {
 
 function refresh() {
   const layout = root.clientWidth;
-  // Use the visual viewport's actual page coordinates, including pinch zoom and pan.
+  // Compare both edges in document coordinates. On Safari the rect can
+  // already include the pinch pan, so adding offsetLeft counts it twice.
   const paint = document.querySelector('figure').getBoundingClientRect();
-  const x = (view?.offsetLeft ?? 0) - paint.left;
+  const paintLeft = paint.left + scrollX;
+  const x = (view?.pageLeft ?? scrollX) - paintLeft;
   const width = view?.width ?? layout;
   const visibleArea = get('visible');
   visibleArea.style.left = x + 'px';
@@ -43,8 +45,7 @@ function refresh() {
     sizes: {
       'Layout viewport': dimensions(layout, root.clientHeight),
       'Visual viewport': view ? dimensions(view.width, view.height) : 'Unavailable',
-      'Window': dimensions(innerWidth, innerHeight),
-      'Visual scale': view ? format(view.scale * 100) + '%' : 'Unavailable'
+      'Window': dimensions(innerWidth, innerHeight)
     },
     background: {
       'Background width': format(paint.width) + ' px',
@@ -65,6 +66,7 @@ function refresh() {
     }
   };
   for (const [id, readings] of Object.entries(groups)) display(id, readings);
+  if (view) groups.sizes['Visual scale'] = format(view.scale * 100) + '%';
   report = ['Viewport', summary, ...Object.values(groups).flatMap(group =>
     Object.entries(group).map(([key,value]) => key + ': ' + value))].join('\n');
 }
