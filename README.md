@@ -8,14 +8,14 @@
 
 <h1 align="center">DuoBackground</h1>
 
-<p align="center">Extend a section’s background behind Safari’s side controls on the iPhone Duo cover display. Keep text, navigation and buttons inside the visible page.</p>
+<p align="center">Extend backgrounds behind Safari’s controls on the iPhone Duo cover display. Keep content inside the visible page.</p>
 
 <p align="center">
-  <a href="docs/cover.png"><img src="docs/cover.png" width="292" alt="Deco’s checkerboard and rainbow extend behind Safari’s controls."></a>
-  <a href="docs/kyo.png"><img src="docs/kyo.png" width="292" alt="Kyo’s graph paper fills the screen while the TestFlight button stays centred on the page."></a>
+  <a href="docs/home.png"><img src="docs/home.png" width="46%" alt="Aether’s homepage with the logo and navigation centred in the visible page."></a>
+  <a href="docs/work.png"><img src="docs/work.png" width="46%" alt="Aether’s Work page with the search field and app list clear of the side controls."></a>
 </p>
 
-Deco and Kyo in Safari on the iPhone Duo simulator. The artwork can cross the page edge while the buttons stay within reach.
+<p align="center">Aether’s Home and Work pages in Safari on the iPhone Duo simulator.</p>
 
 ## Installation
 
@@ -47,11 +47,12 @@ body { margin: 0; }
 
 This enhancement targets iPhone Safari 27 or later. Other browsers, standalone mode, inner displays and unknown layouts keep the usual page width.
 
-On Aether’s Home and Work pages, the gradient continues behind Safari’s controls. The navigation and search field stay inside the visible page.
+## Extend artwork
 
-<p>
-  <a href="docs/home.png"><img src="docs/home.png" width="292" alt="Aether’s homepage with the logo and navigation centred in the visible page."></a>
-  <a href="docs/work.png"><img src="docs/work.png" width="292" alt="Aether’s Work page with the search field and app list clear of the side controls."></a>
+Kyo’s graph paper and stickers reach behind Safari’s controls while the TestFlight button stays centred on the page. Use `data-duo-background="artwork"` to let decorations cross the page edge.
+
+<p align="center">
+  <a href="docs/kyo.png"><img src="docs/kyo.png" width="240" alt="Kyo’s graph paper fills the screen while the TestFlight button stays centred on the page."></a>
 </p>
 
 See [Artwork and layout](docs/layout.md) for stickers and phone previews.
